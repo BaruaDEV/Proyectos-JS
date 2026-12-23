@@ -1,4 +1,4 @@
-import {createRouter, createWebHistory} from 'vue-router';
+import {createRouter, createWebHashHistory} from 'vue-router';
 
 // importamos las vistas de las diferentes secciones
 
@@ -17,7 +17,7 @@ const routes = [
 // crear enrutador con la historia de la web
 
 const router = createRouter({
-    history: createWebHistory(),
+    history: createWebHashHistory(),
     routes
 });
 
