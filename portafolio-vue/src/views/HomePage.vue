@@ -69,6 +69,17 @@ export default {
     background-color: transparent;/* Fondo transparente */
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.9); /* Sombra suave opcional */
 }
+@media (max-width: 768px) {
+    .profile-img {
+        position: static;
+        display: block;
+        width: 70%;
+        margin: 20px;
+    }
+    .home p {
+        max-width: 90%
+    }
+}
 
 .position-link {
     display: inline-block;
