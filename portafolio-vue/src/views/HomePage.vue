@@ -2,12 +2,14 @@
     <div class='home'>
         <h1 class="titulo">¡Hola, soy Mauro Barua!</h1>
         <img src="@/assets/me_7.png" alt="foto de perfil" class="profile-img">
-        <p>Desarrollador web especializado en Javascript, React.js y Vue.js, además, con conocimiento en otras tecnologías.
-         Siempre estoy trabajando y buscando modos de llevar adelante un proyecto y como modificar o mejorar lo proyectos
-         ya elaborados.
-         <br><br>
-         Quieres conocer mas acerca de mis trabajos? o sobre mí? Te invito a que navegues por aqui y me conozcas tanto a mi,
-         de manera mas personal, como a mi formación y proyectos. Todo, ¡en mi portfolio personal!</p>
+        <p>Soy desarrollador backend Java junior. Trabajo con Spring Boot y bases de datos
+            SQL y MongoDB.
+            <br><br>
+            Estudio la Tecnicatura Universitaria en Programación en la UTN y espero recibirme
+            a mediados de 2027.
+            <br><br>
+            Busco mi primer trabajo como programador, en un equipo donde pueda aportar
+            y seguir aprendiendo.</p>
         <router-link to="/projects" class="position-link">Ver mis proyectos</router-link>
     </div>
 </template>
@@ -69,7 +71,7 @@ export default {
 }
 
 .position-link {
-    position: relative;
+    display: inline-block;
     top: -170px;    /* Mueve el enlace 100px desde la parte superior */
     left: 32%;   /* Mueve el enlace 200px desde la parte izquierda */
     background-color: rgba(0, 0, 0, 0.3); /* Fondo semitransparente */
@@ -85,10 +87,10 @@ export default {
     background-color: transparent;/* Fondo transparente */
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.9);
 
-    color: #9a1a81;
+    color: white;
     font-family: 'Arial', sans-serif;
     text-shadow:
-        -2px -2px 7px #3493bc,   /* Sombra hacia la esquina superior izquierda (negra) */
+        -2px -2px 7px black,   /* Sombra hacia la esquina superior izquierda (negra) */
         2px -2px 0 transparent,    /* Sombra hacia la esquina superior derecha (negra) */
         -2px 2px 0 transparent,    /* Sombra hacia la esquina inferior izquierda (negra) */
         2px 2px 0 transparent;     /* Sombra hacia la esquina inferior derecha (negra) */
