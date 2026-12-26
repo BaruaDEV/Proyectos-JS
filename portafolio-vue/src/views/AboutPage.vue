@@ -2,25 +2,18 @@
     <div class="about">
         <div class="textAbout">
             <h1 class="titulo">Sobre mí</h1><br>
-            <img src="@/assets/me_5.jpeg" alt="foto de perfil" class="profile-img">
-            <img src="@/assets/me_2.jpeg" alt="foto de perfil" class="profile-img">
-            <p>Luego de estudiar durante 8 años música y profesarado, me recibi como profesor de múscia orientado
-                en educación musical. Eso me impulso a seguir con mi otra pasión, la informática. Comencé a estudiar
-                de manera particular en 2021. En 2022 realicé y complete el 1er año de ingenieria en informática en la
-                Universidad Nacional Arturo Jauretche, luego tome diferentes cursos, gratuitos de la 
-                Universidad Nacional de Luján y otros pagos de Udemy, donde conocí diferentes tecnologías.
-                Finalmente, pude empezar a desarrollar apliaciones con los conociminetos adquiridos
-                y hoy puedo decir que soy un desarrollador web enfocado en el frontend y el backend, especializado
-                en JavaScript y tecnologías como Vue.js, Node.js y más.
+            <p>Soy profesor de música y doy clases desde hace unos 9 años. Enseñar me acostumbró
+                a explicar temas difíciles con palabras simples, a resolver, a planificar y a trabajar en equipo.
+                También a mantener la calma bajo presión y a resolver imprevistos sin perder el foco.
                 <br><br>
-                Además de otros conocimientos como bases de datos relacional con my sql y no relacional con mongoDB,
-                sigo buscando y aprendiendo con estas tecnologias y otras que me ayuden a poder manejar de la mejor manera
-                diferentes situaciones y proyectos. <br><br>
-                Todo esto siempre apoyado en mi gran familia, que sin el apoyo de ellas no podría lograr mis sueños y metas:</p>
+                Empecé a estudiar programación por mi cuenta en 2021, y en 2022 completé el primer año
+                de Ingeniería en Informática en la Universidad Nacional Arturo Jauretche. Desde 2025
+                curso la Tecnicatura Universitaria en Programación en la UTN, y espero recibirme
+                a mediados de 2027.
+                <br><br>
+                Hoy me enfoco en el backend con Java y Spring Boot, con bases de datos relacionales
+                (MySQL) y no relacionales (MongoDB). También hago frontend con TypeScript y React.</p>
         </div>
-
-        <img src="@/assets/me_6.jpeg" alt="foto de perfil" class="profile-img">
-
         <div class="textLearn">
             <h3><u>ESTUDIOS:</u></h3>
             <b><u>DOCENTE :</u></b>
