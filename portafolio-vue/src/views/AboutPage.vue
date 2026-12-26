@@ -3,7 +3,7 @@
         <div class="textAbout">
             <h1 class="titulo">Sobre mí</h1><br>
             <p>Soy profesor de música y doy clases desde hace unos 9 años. Enseñar me acostumbró
-                a explicar temas difíciles con palabras simples, a resolver, a planificar y a trabajar en equipo.
+                a explicar temas difíciles con palabras simples, a planificar y a trabajar en equipo.
                 También a mantener la calma bajo presión y a resolver imprevistos sin perder el foco.
                 <br><br>
                 Empecé a estudiar programación por mi cuenta en 2021, y en 2022 completé el primer año
@@ -16,209 +16,27 @@
         </div>
         <div class="textLearn">
             <h3><u>ESTUDIOS:</u></h3>
-            <b><u>DOCENTE :</u></b>
-            <p>- Escuela de arte República de Italia 2011 - 2019</p>
-            <b><u>TECONOGÍAS INFORMÁTICAS :</u></b>
-            <p> - Universidad Nacional Arturo Jauretche 2022 <br>
-                - Universidad Nacional de Luján       2023 <br>
-               - Udemy: Python Programador avanzado  2024 <br>
-               - Udemy: JavaScript Programador web   2024 <br>
-            </p>
+            <b><u>INFORMÁTICA:</u></b>
+            <ul>
+                <li>Tecnicatura Universitaria en Programación, Universidad Tecnológica Nacional (2025 - actualidad, egreso previsto 2027)</li>
+                <li>JavaScript, programador web, Udemy (2024)</li>
+                <li>Python, programador avanzado, Udemy (2024)</li>
+                <li>Argentina Programa 4.0, Universidad Nacional de Luján (2023)</li>
+                <li>Ingeniería en Informática, primer año completo, Universidad Nacional Arturo Jauretche (2022)</li>
+            </ul>
+            <b><u>DOCENCIA:</u></b>
+            <ul>
+                <li>Profesorado de Música, Escuela de Arte República de Italia (2011 - 2019)</li>
+            </ul>
+            
         </div>
         <h1 class="titulo">HABILIDADES</h1>
-
-        <div class="stars">
-            <div class="rating-item">
-                <span class="label"> CSS</span>
-                <div class="stars-group">
-                    <span class="star green">&#9733;</span>
-                    <span class="star green">&#9733;</span>
-                    <span class="star green">&#9733;</span>
-                    <span class="star green">&#9733;</span>
-                    <span class="star gray">&#9733;</span>
-                </div>
-            </div>
-            <div class="rating-item">
-                <span class="label"> HTML</span>
-                <div class="stars-group">
-                    <span class="star green">&#9733;</span>
-                    <span class="star green">&#9733;</span>
-                    <span class="star green">&#9733;</span>
-                    <span class="star green">&#9733;</span>
-                    <span class="star gray">&#9733;</span>
-                </div>
-            </div>
-            <div class="rating-item">
-                <span class="label">ANGULAR</span>
-                <div class="stars-group">
-                    <span class="star green">&#9733;</span>
-                    <span class="star green">&#9733;</span>
-                    <span class="star gray">&#9733;</span>
-                    <span class="star gray">&#9733;</span>
-                    <span class="star gray">&#9733;</span>
-                </div>
-            </div>
-            <div class="rating-item">
-                <span class="label">.NET</span>
-                <div class="stars-group">
-                    <span class="star green">&#9733;</span>
-                    <span class="star green">&#9733;</span>
-                    <span class="star gray">&#9733;</span>
-                    <span class="star gray">&#9733;</span>
-                    <span class="star gray">&#9733;</span>
-                </div>
-            </div>
-            <div class="rating-item">
-                <span class="label">C#</span>
-                <div class="stars-group">   
-                    <span class="star green">&#9733;</span>
-                    <span class="star green">&#9733;</span>
-                    <span class="star gray">&#9733;</span>
-                    <span class="star gray">&#9733;</span>
-                    <span class="star gray">&#9733;</span>
-                </div>
-            </div>
-            <div class="rating-item">
-                <span class="label">JAVASCRIPT</span>
-                <div class="stars-group">
-                    <span class="star green">&#9733;</span>
-                    <span class="star green">&#9733;</span>
-                    <span class="star green">&#9733;</span>
-                    <span class="star green">&#9733;</span>
-                    <span class="star gray">&#9733;</span>
-                </div>
-            </div>
-            <div class="rating-item">
-                <span class="label">FRONTEND</span>
-                <div class="stars-group">
-                    <span class="star green">&#9733;</span>
-                    <span class="star green">&#9733;</span>
-                    <span class="star green">&#9733;</span>
-                    <span class="star green">&#9733;</span>
-                    <span class="star gray">&#9733;</span>
-                </div>
-            </div>
-            <div class="rating-item">
-                <span class="label">BACKEND</span>
-                <div class="stars-group">
-                    <span class="star green">&#9733;</span>
-                    <span class="star green">&#9733;</span>
-                    <span class="star green">&#9733;</span>
-                    <span class="star green">&#9733;</span>
-                    <span class="star gray">&#9733;</span>
-                </div>
-            </div>
-            <div class="rating-item">
-                <span class="label">PYTHON</span>
-                <div class="stars-group"> 
-                    <span class="star green">&#9733;</span>
-                    <span class="star green">&#9733;</span>
-                    <span class="star green">&#9733;</span>
-                    <span class="star green">&#9733;</span>
-                    <span class="star gray">&#9733;</span>
-                </div>
-            </div>
-            <div class="rating-item">
-                <span class="label">My SQL</span>
-                <div class="stars-group">
-                    <span class="star green">&#9733;</span>
-                    <span class="star green">&#9733;</span>
-                    <span class="star green">&#9733;</span>
-                    <span class="star gray">&#9733;</span>
-                    <span class="star gray">&#9733;</span>
-                </div>
-            </div>
-            <div class="rating-item">
-                <span class="label">SQL SERVER</span>
-                <div class="stars-group">
-                    <span class="star green">&#9733;</span>
-                    <span class="star green">&#9733;</span>
-                    <span class="star green">&#9733;</span>
-                    <span class="star gray">&#9733;</span>
-                    <span class="star gray">&#9733;</span>
-                </div>
-            </div>
-            <div class="rating-item">
-                <span class="label">MONGO DB</span>
-                <div class="stars-group">
-                    <span class="star green">&#9733;</span>
-                    <span class="star green">&#9733;</span>
-                    <span class="star green">&#9733;</span>
-                    <span class="star gray">&#9733;</span>
-                    <span class="star gray">&#9733;</span>
-                </div>
-            </div>
-            <div class="rating-item">
-                <span class="label">REACT.JS</span>
-                <div class="stars-group">
-                    <span class="star green">&#9733;</span>
-                    <span class="star green">&#9733;</span>
-                    <span class="star green">&#9733;</span>
-                    <span class="star green">&#9733;</span>
-                    <span class="star gray">&#9733;</span>
-                </div>
-            </div>
-            <div class="rating-item">
-                <span class="label">NODE.JS</span>
-                <div class="stars-group">
-                    <span class="star green">&#9733;</span>
-                    <span class="star green">&#9733;</span>
-                    <span class="star green">&#9733;</span>
-                    <span class="star green">&#9733;</span>
-                    <span class="star gray">&#9733;</span>
-                </div>
-            </div>
-            <div class="rating-item">
-                <span class="label">VUE.JS</span>
-                <div class="stars-group">
-                    <span class="star green">&#9733;</span>
-                    <span class="star green">&#9733;</span>
-                    <span class="star gray">&#9733;</span>
-                    <span class="star gray">&#9733;</span>
-                    <span class="star gray">&#9733;</span>
-                </div>
-            </div>
-            <div class="rating-item">
-                <span class="label">EXPRESS</span>
-                <div class="stars-group"> 
-                    <span class="star green">&#9733;</span>
-                    <span class="star green">&#9733;</span>
-                    <span class="star green">&#9733;</span>
-                    <span class="star green">&#9733;</span>
-                    <span class="star gray">&#9733;</span>
-                </div>
-            </div>
-            <div class="rating-item">
-                <span class="label">BASE DE DATOS</span>
-                <div class="stars-group">
-                    <span class="star green">&#9733;</span>
-                    <span class="star green">&#9733;</span>
-                    <span class="star green">&#9733;</span>
-                    <span class="star gray">&#9733;</span>
-                    <span class="star gray">&#9733;</span>
-                </div>
-            </div>
-            <div class="rating-item">
-                <span class="label">DESARROLLADOR DE SOFTWARE</span>
-                <div class="stars-group">
-                    <span class="star green">&#9733;</span>
-                    <span class="star green">&#9733;</span>
-                    <span class="star green">&#9733;</span>
-                    <span class="star gray">&#9733;</span>
-                    <span class="star gray">&#9733;</span>
-                </div>
-            </div>
-            <div class="rating-item">
-                <span class="label">DESARROLLADOR WEB</span>
-                <div class="stars-group">
-                    <span class="star green">&#9733;</span>
-                    <span class="star green">&#9733;</span>
-                    <span class="star green">&#9733;</span>
-                    <span class="star green">&#9733;</span>
-                    <span class="star gray">&#9733;</span>
-                </div>
-            </div>
-        </div>
+        <ul class="habilidades">
+            <li><strong>Backend:</strong> Java, Spring Boot, JPA/Hibernate, Node.js, Python</li>
+            <li><strong>Bases de datos:</strong> SQL, MySQL, MongoDB</li>
+            <li><strong>Frontend:</strong> TypeScript, JavaScript, React, Vue, HTML, CSS</li>
+            <li><strong>Herramientas:</strong> Git, GitHub, Postman, IntelliJ IDEA, VS Code</li>
+        </ul>
     </div>
 </template>
 
@@ -241,63 +59,30 @@ export default {
     padding: 3px;
 }
 
-.stars{
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-
+.habilidades {
+    width: 80%;                           /* Mismo ancho que Estudios */
+    text-align: left;
+    list-style: none;                     /* Saca las viñetas */
     background-color: rgba(0, 0, 0, 0.5); /* Fondo negro con 50% de transparencia */
-    color: white;                         /* Color del texto en blanco */
-    padding: 15px;                        /* Espacio interno alrededor del texto */
-    border-radius: 10px;                  /* Bordes redondeados */
-    margin:20px auto;                    /* Margen externo para separar de otros elementos */
-    width: 95vw;
-    max-width: 1200px;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    margin: 20px auto;                    /* Centra el bloque */
 }
 
-.rating-item {
-    display: flex;
-    justify-content: flex-start;
-    align-items: center; /* Alinea las estrellas y las palabras verticalmente */
-    gap: 10px;           /* Espacio entre el texto y las estrellas */
-}
-
-.stars-group {
-    display:flex;
-    gap: 5px; /*espacio entre cada estrella*/
-    transform: translateY(-2px);
-}
-
-.star {
-    font-size: 1.8vw;
-}
-
-.green {
-    color:green;
-}
-
-.gray {
-    color: gray;
-}
-
-.label {
-    /* min-width: 9vw; Ajusta este valor según el ancho que prefieras */
-    margin-right: 10px;
-    font-size: 1.2rem;
-    white-space: nowrap; /* Evita que el texto de la etiqueta se rompa en varias líneas */
+.habilidades li {
+    margin: 10px 0;                       /* Separa los renglones */
 }
 
 .about {
     color: white;
 
     opacity: 0;                              /* el titulo comienza invisible */
-    transform: traslateY(20px);              /* se mueve un poco hacia abajo */
-    animation: fadeIn 4s ease-out forwards;  /* duracion 2 segundos */
+    animation: fadeIn 1s ease-out forwards;  /* duracion 1 segundos */
 }
 @keyframes fadeIn{
     to{
         opacity:1;                            /* aparece */
-        transform: traslateY(0);              /* vuelve a su posicion */
     }
 }
 
@@ -310,16 +95,6 @@ export default {
     border-radius: 10px;                  /* Bordes redondeados */
     margin: 20px auto;                    /* Margen externo para separar de otros elementos */
     
-}
-
-.profile-img {
-    margin: 50px;
-    width: 30vw;
-    height: auto;
-    max-width: 100%;
-    border-radius: 20px;          /* Bordes redondeados */
-    background-color: transparent;/* Fondo transparente */
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.9); /* Sombra suave opcional */
 }
 
 .textAbout p {
@@ -346,7 +121,7 @@ export default {
         2px -2px 0 transparent,    /* Sombra hacia la esquina superior derecha (negra) */
         -2px 2px 0 #000,    /* Sombra hacia la esquina inferior izquierda (negra) */
         2px 2px 0 transparent;     /* Sombra hacia la esquina inferior derecha (negra) */
-    position: relative;
+        position: relative;
     display: inline-block;
     margin: 20px auto;
 }
@@ -370,35 +145,5 @@ export default {
     transform-origin: bottom left;
 }
 
-/* Ajustes para pantallas mas pequeñas */
 
-@media (max-width: 768px) {
-    .stars {
-        grid-template-columns: repeat(2, 1fr); /* Menos columnas en pantallas más pequeñas */
-        gap: 15px;
-    }
-    
-    .star {
-        font-size: 2.5vw; /* Aumenta el tamaño de las estrellas en pantallas pequeñas */
-    }
-
-    .label {
-        font-size: 1rem; /* Reduce el tamaño de las etiquetas en pantallas pequeñas */
-    }
-}
-
-@media (max-width: 480px) {
-    .stars {
-        grid-template-columns: 1fr; /* Cada fila ocupa todo el ancho en móviles */
-        gap: 10px;
-    }
-
-    .star {
-        font-size: 3.5vw; /* Mayor tamaño de estrellas en móviles */
-    }
-
-    .label {
-        font-size: 0.9rem; /* Ajuste de tamaño de texto en móviles */
-    }
-}
 </style>

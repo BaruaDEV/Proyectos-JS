@@ -24,6 +24,10 @@
 </template>
 
 <script>
+import fs1Image from '@/assets/food-store1.png';
+import fs2Image from '@/assets/food-store2.png';
+
+
 import b2Image from '@/assets/b2.png';
 import b1Image from '@/assets/b1.png';
 
@@ -44,6 +48,14 @@ export default {
     data(){
         return {
             projects: [
+                {
+                    id: 6,
+                    name: 'Food Store',
+                    description: 'Sistema de pedidos para un local de comidas. Backend en Java con JPA/Hibernate y H2, con alta de pedidos en una única transacción. Tienda web en TypeScript con carrito, roles y panel de administración.',
+                    link: 'https://github.com/BaruaDEV/food-store',
+                    img: fs1Image,
+                    img1: fs2Image,
+                },
                 {
                     id: 1,
                     name: 'Gestión de Inventario',
@@ -84,6 +96,7 @@ export default {
                     img: gr1Image,
                     img1: gr2Image
                 },
+                
             ]
         }
     }
@@ -171,6 +184,8 @@ export default {
 .img-sample {
     width: 45vw;
     padding: 20px;
+    aspect-ratio: 16/10;
+    object-fit: contain;
 }
 
 .projects p {
