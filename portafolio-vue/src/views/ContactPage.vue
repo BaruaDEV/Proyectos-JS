@@ -2,7 +2,7 @@
     <div class="contact">
         <h1>Contactos</h1>
         <h3> { MAURO BARUA } </h3>
-        <p> DEVELOPER WEB </p>
+        <p> BACKEND DEVELOPER </p>
         <br><br>
         <div class="contact-indirectos">
             <img src="@/assets/logo-gmail.png">
@@ -78,8 +78,8 @@ img {
 
 .img-link {
     background-color: rgba(0, 0, 0, 0.5);
-    background-color: rgba(0, 0, 0, 0.1); /* Fondo negro con 10% de transparencia */
-    width: 3vw;
+    background-color: rgba(255, 255, 255, 0.5); /* Fondo negro con 10% de transparencia */
+    width: 44px;
     margin: 10px;
     height: auto;
     transition: box-shadow 0.4s ease;

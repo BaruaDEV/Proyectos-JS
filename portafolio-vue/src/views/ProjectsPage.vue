@@ -27,18 +27,8 @@
 import fs1Image from '@/assets/food-store1.png';
 import fs2Image from '@/assets/food-store2.png';
 
-
 import b2Image from '@/assets/b2.png';
 import b1Image from '@/assets/b1.png';
-
-import rd1Image from '@/assets/dispositivos_1.png';
-import rd2Image from '@/assets/dispositivos_2.png';
-
-import ad1Image from '@/assets/adivina.png';
-import ad2Image from '@/assets/adivina_1.png';
-
-import pf1Image from '@/assets/portfolio_1.png';
-import pf2Image from '@/assets/portfolio_2.png';
 
 import gr1Image from '@/assets/Gestor_restaurante.png';
 import gr2Image from '@/assets/Gestor_restaurante_2.png';
@@ -64,30 +54,8 @@ export default {
                     img: b2Image,
                     img1: b1Image,
                 },
-                {
-                    id: 2,
-                    name: 'Regístro de Dispositivos',
-                    description: 'desarrollo de una aplicación simple para registrar productos',
-                    link: 'https://github.com/BaruaDEV/Proyectos-JS/tree/main/Registro_dispositivos',
-                    img: rd1Image,
-                    img1: rd2Image,
-                },
-                {
-                    id: 3,
-                    name: 'Portfolio Personal',
-                    description: 'Mi sitio web personal donde muestro mis proyectos y habilidades como desarrollador web.',
-                    link: 'https://github.com/BaruaDEV/Proyectos-JS/tree/main/portafolio-vue',
-                    img: pf1Image,
-                    img1: pf2Image,
-                },
-                {
-                    id: 4,
-                    name: 'Adivína el Número',
-                    description: 'Mini juego donde deberas adivinar un número del 1 al 10, realizado con React.js.',
-                    link: 'https://github.com/BaruaDEV/Proyectos-JS/tree/main/mi-app',
-                    img: ad1Image,
-                    img1: ad2Image,
-                },
+                
+              
                 {
                     id: 5,
                     name: 'Gestor de Restaurante',
@@ -116,6 +84,7 @@ export default {
     text-align: center;
     padding: 20px;
     color:white;
+    box-sizing: border-box;
 }
 
 .textProject {
@@ -169,7 +138,7 @@ export default {
 .img-link {
     background-color: rgba(0, 0, 0, 0.5);
     background-color: rgba(255, 255, 255, 0.5); /* Fondo negro con 50% de transparencia */
-    width: 3vw;
+    width: 44px;
     margin: 10px;
     height: auto;
     transition: box-shadow 0.4s ease;
@@ -195,5 +164,17 @@ export default {
     border-radius: 10px;                  /* Bordes redondeados */
     margin: 20px auto;                    /* Margen externo para separar de otros elementos */
     width: 80%;                           /* Ajusta el ancho al contenido */
+}
+
+.projects ul {
+    list-style: none;
+    padding: 0;
+}
+
+@media (max-width: 768px) {
+    .img-sample {
+        width: 100%;
+        padding: 10px 0;
+    }
 }
 </style>

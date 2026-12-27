@@ -72,6 +72,7 @@ export default {
 @media (max-width: 768px) {
     .profile-img {
         position: static;
+        float: none;
         display: block;
         width: 70%;
         margin: 20px;
